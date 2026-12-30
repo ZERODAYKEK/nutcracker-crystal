@@ -1,0 +1,16 @@
+# everything the build makes
+/build/
+/stage/build/
+/score/build/
+__pycache__/
+*.pyc
+# things you bring yourself
+/ext/
+*.gb
+*.gbc
+*.sav
+*.bin
+*.sf2
+# films
+*.mp4
+*.wav

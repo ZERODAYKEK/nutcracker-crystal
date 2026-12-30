@@ -1,0 +1,13 @@
+00_tuning     corr 0.99821 delay 1.28 ms gain 0.1245 SNR below 9 kHz 24.4 dB  level -42.2 dB
+01_overture   corr 0.99654 delay 1.26 ms gain 0.1235 SNR below 9 kHz 21.6 dB  level -45.7 dB
+02_march      corr 0.99529 delay 1.29 ms gain 0.1236 SNR below 9 kHz 20.2 dB  level -35.3 dB
+03_midnight   corr 0.99611 delay 1.27 ms gain 0.1240 SNR below 9 kHz 21.1 dB  level -36.6 dB
+04_snow       corr 0.99515 delay 1.28 ms gain 0.1235 SNR below 9 kHz 20.1 dB  level -38.0 dB
+04b_sweets    corr 0.99689 delay 1.28 ms gain 0.1242 SNR below 9 kHz 22.0 dB  level -35.3 dB
+05_coffee     corr 0.99594 delay 1.28 ms gain 0.1238 SNR below 9 kHz 20.9 dB  level -39.3 dB
+06_tea        corr 0.99206 delay 1.29 ms gain 0.1228 SNR below 9 kHz 17.9 dB  level -35.6 dB
+07_trepak     corr 0.99789 delay 1.28 ms gain 0.1243 SNR below 9 kHz 23.7 dB  level -34.0 dB
+08_marzipan   corr 0.99131 delay 1.27 ms gain 0.1226 SNR below 9 kHz 17.5 dB  level -35.7 dB
+09_flowers    corr 0.99781 delay 1.28 ms gain 0.1244 SNR below 9 kHz 23.6 dB  level -33.6 dB
+10_sugarplum  corr 0.99828 delay 1.27 ms gain 0.1243 SNR below 9 kHz 24.6 dB  level -37.7 dB
+11_bows       corr 0.99767 delay 1.28 ms gain 0.1242 SNR below 9 kHz 23.3 dB  level -33.0 dB
